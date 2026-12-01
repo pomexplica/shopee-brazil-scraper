@@ -15,7 +15,7 @@ Data from **Shopee Brazil (shopee.com.br) without login, cookies or an account**
 - **Bad reviews in one call:** `reviewStars: 1` returns only the 1-star reviews of a shop, with product, variation, text, photos and the seller's reply.
 - **Product details:** title, description, images, brand, categories, attributes, every variation with its stock, shop city and condition.
 - **Keyword suggestions:** what Shopee suggests for a keyword, in order: the search terms buyers use.
-- **No login, no cookies:** nothing to set up and no account at risk.
+- **No login or cookies needed from you:** nothing to set up.
 
 ## Input
 
